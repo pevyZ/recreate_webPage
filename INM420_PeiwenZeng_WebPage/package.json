@@ -1,0 +1,16 @@
+{
+  "name": "inm420_webpage",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "lite-server --baseDir=\"public\""
+  },
+  "keywords": [],
+  "author": "Pevy",
+  "license": "private",
+  "private": "true",
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
